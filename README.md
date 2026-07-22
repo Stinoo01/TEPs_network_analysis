@@ -4,12 +4,11 @@ This repository contains the code for the analysis of the organization of DEGs t
 
 
 
-The folder `Data` contains the data counts used in this study. It is possible to download original raw data to the respective GEO series.
+The folder `Disease module` contains the seed genes downloaded from IntOGen and GediPNet.
 
-The file `main.R` contains the code for conducting the analysis and creating train and test data.
+The file `main.R` contains the code for conducting the analysis.
 
-The folder `supplementary materials` contains further information about the analysis, inclusing the complete set of enrichment analysis, cohort description and .
-
+The folder `supplementary materials` contains the data for replicating the experiments as well as further information about the analysis, including the complete set of enrichment analysis and cohort description.
 
 ## System Requirements
 
