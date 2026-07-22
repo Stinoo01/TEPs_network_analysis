@@ -3,6 +3,10 @@
 This repository contains the code for the analysis of the organization of DEGs tumor educated platelet with respect to the disease module in the interactome.
 
 
+<p align="center">
+  <img src="overview.png" width="850">
+</p>
+
 
 The folder `Disease module` contains the seed genes downloaded from IntOGen and GediPNet.
 
